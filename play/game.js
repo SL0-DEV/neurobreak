@@ -5,6 +5,7 @@
   const guide=get('guide'), full=get('expand');
   const loader=get('loader'), problem=get('problem'), progress=loader.querySelector('progress');
   const status=get('status');
+  const revision=new URL(document.currentScript.src).search;
   let instance, failed=false, last=0;
   const focus=()=>{if(!guide.open&&!failed)canvas.focus({preventScroll:true})};
   const pause=()=>instance?.SendMessage('NEUROBREAK  |  The Rust Slums','PauseForWebsite');
@@ -29,14 +30,14 @@
     }
     const build='./Build/';
     const script=document.createElement('script');
-    script.src=build+'Web.loader.js';
+    script.src=build+'Web.loader.js'+revision;
     script.onerror=()=>fail('The game files could not be reached. Check your connection and try again.');
     script.onload=async()=>{
       try{
         instance=await createUnityInstance(canvas,{
-          dataUrl:build+'Web.data.unityweb',
-          frameworkUrl:build+'Web.framework.js.unityweb',
-          codeUrl:build+'Web.wasm.unityweb',
+          dataUrl:build+'Web.data.unityweb'+revision,
+          frameworkUrl:build+'Web.framework.js.unityweb'+revision,
+          codeUrl:build+'Web.wasm.unityweb'+revision,
           streamingAssetsUrl:'StreamingAssets',
           companyName:'Rust Slums',productName:'NEUROBREAK',productVersion:'0.3.0',
           devicePixelRatio:1,
