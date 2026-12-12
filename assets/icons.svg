@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="bolt" viewBox="0 0 40 40"><path fill="currentColor" d="M18.8 1H35L24 15h12L10 40l6.8-18H5z"/><path fill="currentColor" d="m8 6 6-1-7 12H1zM31 23l7-4-7 13h-7z"/></symbol>
+  <symbol id="pad" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.95" stroke-linejoin="round" stroke-linecap="round"><path d="M7.3 5.7h9.4c3.3 0 4.2 2.8 5 6.5l.9 4.2c.6 3.1-2.2 4.4-4.3 2.4l-2.8-3H8.6l-2.9 3c-2 2-4.9.7-4.3-2.4l.9-4.2c.8-3.7 1.7-6.5 5-6.5Z"/><path d="M5.5 10.9h4m-2-2v4m8-.6h.05M18 9.5h.05"/></g></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path d="M6 3.8a1 1 0 0 1 1.55-.83L21 11.13a1.02 1.02 0 0 1 0 1.74L7.55 21a1 1 0 0 1-1.55-.85z" fill="currentColor"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17M13 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.4"/></symbol>
+  <symbol id="up" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none" stroke="currentColor" stroke-width="2.45"/></symbol>
+  <symbol id="keyboard" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75"><rect x="1.6" y="5" width="20.8" height="14" rx="2"/><path d="M4.5 9h2m2 0h2m2 0h2m2 0h2M4.5 12h2m2 0h2m2 0h2m2 0h2M7 15h10"/></g></symbol>
+  <symbol id="screen" viewBox="0 0 24 24"><g stroke-width="1.8" fill="none" stroke="currentColor"><rect x="2" y="3.5" width="20" height="14" rx="2"/><path d="M12 18v3M7 21h10"/></g></symbol>
+  <symbol id="full" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6" stroke="currentColor" stroke-width="2" fill="none"/></symbol>
+  <symbol id="exit" viewBox="0 0 24 24"><path d="M10 4v6H4m16 0h-6V4M4 14h6v6m4 0v-6h6" stroke="currentColor" stroke-width="2" fill="none"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19" stroke="currentColor" stroke-width="2.1" fill="none"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="m5 6 7 6 7-6m-14 6 7 6 7-6" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20" stroke="currentColor" stroke-width="2.2" fill="none"/></symbol>
+</svg>

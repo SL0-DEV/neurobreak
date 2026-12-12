@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#060d1b">
+  <title>Play NEUROBREAK — Neo Arcadia</title>
+  <meta name="description" content="Play the full NEUROBREAK campaign in your browser. Bring a keyboard and mouse or connect a gamepad.">
+  <link rel="canonical" href="https://sl0-dev.github.io/neurobreak/play/">
+  <link rel="icon" type="image/svg+xml" href="../assets/icon.svg">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="game.css">
+  <script src="../common.js" defer></script>
+  <script src="game.js" defer></script>
+</head>
+<body class="game-page">
+  <header class="playbar">
+    <a class="tool back" href="../"><svg class="icon " aria-hidden="true"><use href="../assets/icons.svg#arrow"/></svg> <span>Home</span></a>
+    <a class="brand" href="../" aria-label="Neurobreak home"><svg class="icon " aria-hidden="true"><use href="../assets/icons.svg#bolt"/></svg><span>NEURO<b>BREAK</b></span></a>
+    <div class="tools">
+      <button type="button" class="tool" id="help" aria-label="Show controls"><svg class="icon " aria-hidden="true"><use href="../assets/icons.svg#keyboard"/></svg> <span>Controls</span></button>
+      <button type="button" class="tool" id="expand" aria-label="Fullscreen"><svg class="icon " aria-hidden="true"><use href="../assets/icons.svg#full"/></svg> <span>Fullscreen</span></button>
+    </div>
+  </header>
+  <main class="game-screen" id="screen">
+    <div class="deck">
+      <canvas id="unity-canvas" width="1280" height="720" tabindex="0" aria-label="NEUROBREAK game. Press Enter to select and P to pause."></canvas>
+      <section id="loader" role="status">
+        <div class="loading-panel">
+          <div class="eyebrow"><i class="slashes" aria-hidden="true"></i>Neo Arcadia</div>
+          <h1 aria-label="Neurobreak"><span>Neuro</span><span>Break<i aria-hidden="true"></i></span></h1>
+          <div class="load-line">
+            <span id="status">Loading game</span>
+            <span id="percent" aria-hidden="true">0%</span>
+          </div>
+          <progress value="0" max="100" aria-label="Game download"></progress>
+          <p>Use a keyboard and mouse or a gamepad.</p>
+          <noscript>This game needs JavaScript. Enable it and reload the page.</noscript>
+        </div>
+      </section>
+      <section id="problem" hidden role="alert">
+        <h2>Game <em>offline</em></h2>
+        <p></p>
+        <div class="actions"><button class="cta" id="retry">Try again</button><a class="cta hollow" href="../">Home</a></div>
+      </section>
+    </div>
+  </main>
+  <div class="game-info">
+    <span><i class="slashes" aria-hidden="true"></i> <span id="input-hint">Enter to select <b>·</b> P to pause</span></span>
+    <span>Checkpoints save in this browser.</span>
+  </div>
+  <p class="mobile-tip">Connect a gamepad or keyboard and turn your device sideways to play.</p>
+  <dialog id="guide" aria-labelledby="guide-title">
+    <div class="dialog-head"><h3 id="guide-title">Controls</h3><button class="icon-button close" type="button" aria-label="Close dialog" data-close><svg class="icon " aria-hidden="true"><use href="../assets/icons.svg#close"/></svg></button></div>
+    <div data-switch></div>
+    <div class="bindings" data-bindings></div>
+    <p class="hint">Use the in-game Settings menu to change bindings or graphics. Press P to pause before leaving. Save and exit returns you to the title screen.</p>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#060d1b">
+  <title>NEUROBREAK — Play the 3D action platformer</title>
+  <meta name="description" content="Play NEUROBREAK free in your browser. Join Kai Reyes on a rooftop rescue through the Rust Slums, the Hanging Wilds and Crown Spire HQ.">
+  <link rel="canonical" href="https://sl0-dev.github.io/neurobreak/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sl0-dev.github.io/neurobreak/">
+  <meta property="og:title" content="NEUROBREAK — Play in your browser">
+  <meta property="og:description" content="One signal took over Neo Arcadia. Grapple, dash and fight across three worlds to break it.">
+  <meta property="og:image" content="https://sl0-dev.github.io/neurobreak/assets/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/neo-arcadia.webp" as="image" fetchpriority="high">
+  <link rel="preload" href="assets/display.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="common.js" defer></script>
+  <script src="home.js" defer></script>
+</head>
+<body id="overview">
+  <a class="skip" href="#start">Skip to game</a>
+  <header class="masthead">
+    <div class="wrap topbar">
+      <a class="brand" href="#overview" aria-label="Neurobreak home"><svg class="icon " aria-hidden="true"><use href="assets/icons.svg#bolt"/></svg><span>NEURO<b>BREAK</b></span></a>
+      <nav aria-label="Main" id="nav">
+        <a href="#overview" aria-current="location">Overview</a>
+        <a href="#worlds">Worlds</a>
+        <a href="#controls">Controls</a>
+      </nav>
+      <a class="cta nav-play" href="play/">Play now <svg class="icon " aria-hidden="true"><use href="assets/icons.svg#up"/></svg></a>
+      <button class="icon-button hamburger" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false"><svg class="icon " aria-hidden="true"><use href="assets/icons.svg#menu"/></svg><svg class="icon " aria-hidden="true"><use href="assets/icons.svg#close"/></svg></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-label="Play Neurobreak">
+      <img class="key-art" src="assets/neo-arcadia.webp" width="1774" height="887" alt="Kai Reyes above Neo Arcadia, his red scarf flying against the sunset." fetchpriority="high">
+      <div class="sparks" aria-hidden="true"></div>
+      <div class="wrap hero-inner">
+        <div class="intro">
+          <div class="eyebrow"><i class="slashes" aria-hidden="true"></i>3D action platformer</div>
+          <h1 aria-label="Neurobreak"><span>Neuro</span><span>Break<i aria-hidden="true"></i></span></h1>
+          <p>One signal took control of Neo Arcadia. Grapple, dash, and fight across three worlds to break it.</p>
+          <div class="actions">
+            <a id="start" class="cta" href="play/"><svg class="icon " aria-hidden="true"><use href="assets/icons.svg#pad"/></svg>Play in browser</a>
+            <button type="button" class="cta hollow" data-movie="trailer"><svg class="icon " aria-hidden="true"><use href="assets/icons.svg#play"/></svg>Watch trailer</button>
+          </div>
+          <div class="compat"><svg class="icon " aria-hidden="true"><use href="assets/icons.svg#screen"/></svg>Free to play <i></i> Keyboard &amp; mouse or gamepad</div>
+        </div>
+      </div>
+      <a class="scroll" href="#worlds" aria-label="Explore the worlds"><svg class="icon " aria-hidden="true"><use href="assets/icons.svg#down"/></svg></a>
+    </section>
+    <section class="block worlds" id="worlds" aria-labelledby="worlds-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow"><i class="slashes" aria-hidden="true"></i>Beyond the rooftops</div>
+            <h2 id="worlds-title">Explore the <em>worlds</em></h2>
+          </div>
+          <button class="text-action" data-movie="worlds"><svg class="icon " aria-hidden="true"><use href="assets/icons.svg#play"/></svg> Watch showcase <small>0:53</small></button>
+        </div>
+        <div class="locations">
+          <article class="place world-1">
+            <button data-movie="worlds" data-chapter="0" aria-label="Watch The Rust Slums in the world showcase">
+              <img loading="lazy" width="1120" height="630" src="assets/slums.webp" alt="">
+              <span class="num">World 01</span><span class="go"><svg class="icon " aria-hidden="true"><use href="assets/icons.svg#play"/></svg></span>
+            </button>
+            <h3>The Rust Slums</h3>
+            <p>Chase the rail line across rain-soaked rooftops. Free the workers and power up the first portal.</p>
+          </article>
+          <article class="place world-2">
+            <button data-movie="worlds" data-chapter="1" aria-label="Watch The Hanging Wilds in the world showcase">
+              <img loading="lazy" width="1120" height="630" src="assets/wilds.webp" alt="">
+              <span class="num">World 02</span><span class="go"><svg class="icon " aria-hidden="true"><use href="assets/icons.svg#play"/></svg></span>
+            </button>
+            <h3>The Hanging Wilds</h3>
+            <p>Ride launch flowers above the clouds, chain grapples, and follow a melody through the grove.</p>
+          </article>
+          <article class="place world-3">
+            <button data-movie="worlds" data-chapter="2" aria-label="Watch Crown Spire HQ in the world showcase">
+              <img loading="lazy" width="1120" height="630" src="assets/spire.webp" alt="">
+              <span class="num">World 03</span><span class="go"><svg class="icon " aria-hidden="true"><use href="assets/icons.svg#play"/></svg></span>
+            </button>
+            <h3>Crown Spire HQ</h3>
+            <p>Slip through moving scanners and find the control room at the heart of Halden’s factory.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="block control-section" id="controls" aria-labelledby="controls-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow"><i class="slashes" aria-hidden="true"></i>Field guide</div>
+            <h2 id="controls-title">Know your <em>moves</em></h2>
+          </div>
+          <div data-switch></div>
+        </div>
+        <div class="guide">
+          <div class="tips">
+            <img src="assets/fight.webp" width="1120" height="630" alt="Kai charges toward Anvil on a rooftop." loading="lazy">
+            <h3>Break the signal</h3>
+            <p>A white diamond means you can parry. Dash away from a red cross. Once the blue Signal bar runs out, move close and use Rescue to free the person.</p>
+          </div>
+          <div class="bindings" data-bindings></div>
+        </div>
+      </div>
+    </section>
+    <section class="finish">
+      <img src="assets/roof.webp" width="1920" height="1080" alt="" loading="lazy">
+      <div class="wrap">
+        <h2>Free <em>Neo Arcadia</em></h2>
+        <a href="play/" class="cta"><svg class="icon " aria-hidden="true"><use href="assets/icons.svg#pad"/></svg>Play in browser</a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap bottom">
+      <a class="brand" href="#overview" aria-label="Neurobreak home"><svg class="icon " aria-hidden="true"><use href="assets/icons.svg#bolt"/></svg><span>NEURO<b>BREAK</b></span></a>
+      <button type="button" id="credits-btn">Credits</button>
+      <a href="#overview">Back to top <svg class="icon " aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg></a>
+    </div>
+  </footer>
+  <dialog id="movie" aria-labelledby="movie-name">
+    <div class="dialog-head"><h3 id="movie-name">Gameplay trailer</h3><button class="icon-button close" type="button" aria-label="Close dialog" data-close><svg class="icon " aria-hidden="true"><use href="assets/icons.svg#close"/></svg></button></div>
+    <video controls playsinline preload="none" aria-label="Neurobreak gameplay video"></video>
+    <div class="chapters" hidden>
+      <button data-seek="0">01 <span>Rust Slums</span></button>
+      <button data-seek="14.4">02 <span>Hanging Wilds</span></button>
+      <button data-seek="31.867">03 <span>Crown Spire HQ</span></button>
+    </div>
+  </dialog>
+  <dialog id="credits" aria-labelledby="credits-title">
+    <div class="dialog-head"><h3 id="credits-title">Credits</h3><button class="icon-button close" type="button" aria-label="Close dialog" data-close><svg class="icon " aria-hidden="true"><use href="assets/icons.svg#close"/></svg></button></div>
+    <div class="credit-body">
+      <p>NEUROBREAK by SL0-DEV. Made with Unity. Gameplay and world footage captured in-engine.</p>
+      <p>Music and sound design use Ultimate SFX Bundle – HD Remaster, including OST Pro.</p>
+      <p>Typefaces by the Barlow Project Authors. <a href="assets/barlow-OFL.txt">Barlow</a> and <a href="assets/barlowcondensed-OFL.txt">Barlow Condensed</a> are available under the SIL Open Font License.</p>
+      <p class="caution">The game and videos contain flashing lights and stylized combat.</p>
+    </div>
+  </dialog>
+</body>
+</html>
